@@ -5,8 +5,8 @@ oracledb.init_oracle_client()
 
 # Function to query tables from AS8
 conn = oracledb.connect(
-    user="FINISHHH",
-    password="FINISHHHHHHHHHHHHHHHHHHHHH",
+    user="relrepem",
+    password="relrep2020",
     host="exa08-scan.exelonds.com",
     port=1800,
     service_name="AS8EEDRP_APP.EXELONDS.COM",
